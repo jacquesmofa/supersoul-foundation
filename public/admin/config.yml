@@ -1258,10 +1258,6 @@ collections:
                 label: "Text"
                 required: false
                 widget: "text"
-          - name: "note"
-            label: "Small note"
-            required: false
-            widget: "text"
       - name: "privacy"
         label: "Privacy"
         file: "src/content/pages/privacy.json"
