@@ -12,6 +12,7 @@ Toronto community nonprofit (founded 2023): advocacy for women and girls, mental
 - This site must look custom-made for this client, never like a template. Never reuse another client's palette, font pairing, layout rhythm or signature element.
 - Read `brand-dna.md` before any design or content change. Don't invent facts: no invented people, statistics, events, partners or testimonials. Every placeholder goes in `PLACEHOLDERS.md`; missing details are hidden, never shown as "to be added".
 - Community audience: photos show Black women and girls (about 95% Black faces). Never reuse another client's photos.
+- Stand-in photos: licence-free stock photos are simply shown, with NO note to visitors about them (owner rule). They are replaced when SuperSoul's own photos arrive; PLACEHOLDERS.md is the only record.
 - Done means: `npm ci && npm run build` passes, desktop (1440) and phone (390, 768, 1000) checked, alt text, AA contrast, page titles/descriptions, compressed images.
 - Push to `main` only after the build passes and the change is verified. Never commit secrets.
 - Commits: author `Jacques Mofa <245858745+jacquesmofa@users.noreply.github.com>`. No co-author, session or tool attribution lines in commit messages or pull requests.
