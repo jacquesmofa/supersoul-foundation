@@ -48,7 +48,6 @@ export default function Gallery() {
               </ul>
             </div>
           ))}
-          <p className="mt-12 text-sm text-cocoa">{page.note}</p>
         </div>
       </section>
       {view && <Lightbox photos={view.album.photos} index={view.i} onClose={() => setView(null)} className="bg-night/95" buttonClass="bg-gold text-night hover:bg-gold-bright" />}

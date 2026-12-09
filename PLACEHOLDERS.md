@@ -4,7 +4,7 @@ Everything that still needs SuperSoul's real information. Nothing below is shown
 
 ## Needed from SuperSoul
 - **Logo**: the demo uses `supersoul-black-gold-logo.jpg`, which was not supplied. A drawn gold mark stands in (header, footer, favicon, share card). Send the logo file (PNG or SVG, ideally with a transparent background) and it will replace the mark everywhere.
-- **Photos**: none supplied. All photos are Pexels stock (free licence, checked by eye; never used on another studio site). Replace with real SuperSoul photos: outreach days, Walk It Off Sis! walks, Sisterhood gatherings, awareness events. The gallery shows a one-line note saying the photos are illustrative. Search the content files for `images.pexels.com` to find each one.
+- **Photos**: none supplied. All photos are Pexels stock (free licence, checked by eye; never used on another studio site). Replace with real SuperSoul photos: outreach days, Walk It Off Sis! walks, Sisterhood gatherings, awareness events. Search the content files for `images.pexels.com` to find each one.
 - **Domain**: not bought yet. The site uses `https://supersoulfoundation.org` as a working address (see DEVELOPMENT.md for the 3 places to change).
 - **Phone, mailing address, hours**: not given (hidden).
 - **Social media links**: none given (hidden). Add them in `site.json > socials`.
