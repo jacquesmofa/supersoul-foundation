@@ -23,7 +23,10 @@ export default function ProgramExplorer() {
                 <span className="block text-xs font-semibold uppercase tracking-[0.24em] text-gold-deep">{x.tag}</span>
                 <span className="mt-1 block font-display text-[clamp(1.5rem,2.6vw,2.15rem)] leading-tight">{x.name}</span>
                 <span className={`grid transition-all duration-500 lg:hidden ${active === i ? 'grid-rows-[1fr]' : 'grid-rows-[0fr]'}`}>
-                  <span className="overflow-hidden"><span className="mt-3 block text-cocoa">{x.short}</span></span>
+                  <span className="overflow-hidden">
+                    <span className="mt-3 block text-cocoa">{x.short}</span>
+                    <span className="mt-4 block overflow-hidden rounded-2xl"><Img src={x.image} alt="" width={700} ratio={0.6} sizes="90vw" className="aspect-[5/3] w-full object-cover" /></span>
+                  </span>
                 </span>
               </span>
               <span className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-full border text-xl transition-all duration-300 ${active === i ? 'border-gold bg-gold text-night shadow-[0_0_24px_-4px_#E4B43F]' : 'border-ivory-line text-cocoa'}`}>
