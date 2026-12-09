@@ -50,7 +50,7 @@ export default function Gallery() {
           ))}
         </div>
       </section>
-      {view && <Lightbox photos={view.album.photos} index={view.i} onClose={() => setView(null)} className="bg-night/95" buttonClass="bg-gold text-night hover:bg-gold-bright" />}
+      {view && <Lightbox photos={view.album.photos} index={view.i} onClose={() => setView(null)} className="bg-[#231c1a]/[.97] backdrop-blur-md" buttonClass="flex items-center justify-center rounded-full bg-gold text-night shadow-[0_0_30px_-6px_#F7D77E] hover:bg-gold-bright" />}
     </>
   );
 }

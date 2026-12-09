@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
 import { photo } from '../lib/photo';
 
 export type LightboxPhoto = { src: string; alt?: string };
@@ -40,7 +41,7 @@ export default function Lightbox({
   }, [go, onClose]);
 
   const p = photos[i];
-  return (
+  return createPortal(
     <div
       role="dialog"
       aria-modal="true"
@@ -72,6 +73,7 @@ export default function Lightbox({
       <p className="absolute bottom-4 left-1/2 -translate-x-1/2 text-sm tracking-widest text-white/80">
         {i + 1} / {photos.length}
       </p>
-    </div>
+    </div>,
+    document.body,
   );
 }
