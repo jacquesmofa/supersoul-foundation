@@ -1,0 +1,42 @@
+{
+  "hero": {
+    "eyebrow": "Support Our Work",
+    "title": "Your gift can change a story.",
+    "text": "Every gift helps sustain outreach and community initiatives: meals shared with neighbours, conversations that break the silence around abuse and mental health, and spaces where women and girls can belong.",
+    "image": "https://images.pexels.com/photos/7358424/pexels-photo-7358424.jpeg",
+    "imageAlt": "A Black mother and daughter hugging and laughing"
+  },
+  "ways": [
+    {
+      "t": "Give a gift",
+      "d": "Support SuperSoul Foundation's programs where the need is greatest.",
+      "icon": "ri-hand-heart-line",
+      "subject": "Donation Enquiry"
+    },
+    {
+      "t": "Sponsor a program",
+      "d": "Choose a program, from Feed the Homeless to Walk It Off Sis!, and help it reach further.",
+      "icon": "ri-medal-line",
+      "subject": "Program Sponsorship"
+    },
+    {
+      "t": "Give in kind",
+      "d": "Donate food, supplies or services that our outreach and events can use.",
+      "icon": "ri-gift-2-line",
+      "subject": "In-kind Donation"
+    }
+  ],
+  "how": {
+    "heading": "How to give today",
+    "text": "We are setting up online giving. For now, please email us and we will personally walk you through contributing or sponsoring a program."
+  },
+  "impact": {
+    "heading": "What your support makes possible",
+    "items": [
+      "Food and practical care for neighbours experiencing hardship",
+      "Awareness initiatives for women's safety and mental health",
+      "Sisterhood gatherings where women find belonging",
+      "Walk It Off Sis! moments of movement and connection"
+    ]
+  }
+}

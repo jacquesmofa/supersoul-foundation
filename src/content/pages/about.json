@@ -1,0 +1,86 @@
+{
+  "hero": {
+    "eyebrow": "About SuperSoul",
+    "title": "Strength for the soul. Hope for the journey.",
+    "text": "SuperSoul Foundation Inc. is a Toronto nonprofit, founded in 2023, that stands with women and girls, opens honest conversations about mental health and brings practical care to neighbours facing hardship.",
+    "image": "https://images.pexels.com/photos/7951920/pexels-photo-7951920.jpeg",
+    "imageAlt": "A group of Black women standing together, confident and smiling"
+  },
+  "story": {
+    "eyebrow": "Our Story",
+    "heading": "It began with a simple conviction: no one should feel invisible.",
+    "text": [
+      "SuperSoul Foundation was founded in Toronto in 2023 on a simple conviction: it matters, deeply, when someone shows up. A woman who finally feels believed. A young girl who hears that her voice counts. A neighbour on the street who is greeted with a warm meal and a kind word.",
+      "Those moments are small, but they change lives. SuperSoul Foundation exists to multiply them: to create supportive spaces, to raise awareness, to advocate for vulnerable women and girls and to respond to community needs with compassion and action.",
+      "We are community-focused by design. Our work happens in conversations, on sidewalks, on walking trails and in circles of women who choose to lift each other up."
+    ],
+    "image": "https://images.pexels.com/photos/18683915/pexels-photo-18683915.jpeg",
+    "imageAlt": "A Black woman smiling up into warm golden sunlight"
+  },
+  "name": {
+    "eyebrow": "Why “SuperSoul”",
+    "heading": "Every person carries a strength that hardship cannot erase.",
+    "text": "We chose our name because we believe in the soul's power to heal, to hope and to rise again. Our role is not to rescue anyone. It is to stand beside people, to remind them of that strength and to help create the conditions in which it can shine."
+  },
+  "mission": "To restore hope and rebuild lives by creating supportive spaces, raising awareness, advocating for vulnerable women and girls, and responding to community needs with compassion and action.",
+  "hope": "A kinder, safer and stronger community, where every woman, every girl and every person facing hardship is seen, supported and given room to thrive, and where no one feels invisible.",
+  "values": [
+    {
+      "name": "Compassion",
+      "short": "Meeting people with empathy and care.",
+      "text": "We lead with the heart. We listen before we speak, and we meet every person where they are, without judgement.",
+      "icon": "ri-heart-3-line"
+    },
+    {
+      "name": "Dignity",
+      "short": "Honouring every person's worth and voice.",
+      "text": "Everyone deserves respect, privacy and choice. We protect the dignity of the people we serve in every interaction and every story we share.",
+      "icon": "ri-vip-crown-2-line"
+    },
+    {
+      "name": "Empowerment",
+      "short": "Encouraging confidence, choice and growth.",
+      "text": "We believe in people's ability to shape their own lives. We encourage, we equip and we celebrate every step forward.",
+      "icon": "ri-seedling-line"
+    },
+    {
+      "name": "Community",
+      "short": "Creating change through collective action.",
+      "text": "Lasting change happens together. We build bridges between neighbours, organizations and partners who share our heart."
+    }
+  ],
+  "how": {
+    "eyebrow": "How We Work",
+    "heading": "Showing up with care, every time.",
+    "items": [
+      {
+        "t": "We listen first",
+        "d": "The people we serve are the experts in their own lives. Their voices guide what we do."
+      },
+      {
+        "t": "We protect privacy",
+        "d": "Stories are shared only with consent. What is told to us in confidence stays that way."
+      },
+      {
+        "t": "We connect, not replace",
+        "d": "We work alongside crisis lines, shelters, clinics and community services, helping people reach the right support."
+      },
+      {
+        "t": "We act together",
+        "d": "Volunteers, partners and donors make every program possible. Compassion grows when it is shared."
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Be part of the story.",
+    "text": "Whether you give an hour, a skill, a partnership or a gift, you help make hope visible in our city.",
+    "primary": {
+      "label": "Get involved",
+      "to": "/get-involved"
+    },
+    "secondary": {
+      "label": "Explore our programs",
+      "to": "/programs"
+    }
+  }
+}

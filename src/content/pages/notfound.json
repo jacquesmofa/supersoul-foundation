@@ -1,0 +1,8 @@
+{
+  "title": "This page has wandered off.",
+  "text": "The page you are looking for may have moved. Let us help you find your way back.",
+  "cta": {
+    "label": "Back to home",
+    "to": "/"
+  }
+}

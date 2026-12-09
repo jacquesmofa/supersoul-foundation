@@ -1,0 +1,11 @@
+{
+  "items": [
+    { "label": "About", "to": "/about" },
+    { "label": "Programs", "to": "/programs" },
+    { "label": "Walk It Off Sis!", "to": "/programs/walk-it-off-sis" },
+    { "label": "Get Involved", "to": "/get-involved" },
+    { "label": "Gallery", "to": "/gallery" },
+    { "label": "Contact", "to": "/contact" }
+  ],
+  "cta": { "label": "Support Our Work", "to": "/donate" }
+}

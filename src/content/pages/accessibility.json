@@ -1,0 +1,17 @@
+{
+  "title": "Accessibility",
+  "sections": [
+    {
+      "h": "Our commitment",
+      "p": "SuperSoul Foundation wants everyone to be able to use this website, including people who use screen readers, keyboards, magnification or other assistive technology."
+    },
+    {
+      "h": "What we have done",
+      "p": "We aim to meet the Web Content Accessibility Guidelines (WCAG 2.1) level AA: readable colour contrast, descriptions for photos, clear headings, full keyboard use, visible focus, and respect for the reduced-motion setting on your device (moving photos stop swinging)."
+    },
+    {
+      "h": "Tell us",
+      "p": "If something on this website is hard to use, please tell us at Supersoulfoundation1@gmail.com and we will fix it or send you the information another way."
+    }
+  ]
+}

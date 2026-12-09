@@ -1,0 +1,89 @@
+{
+  "hero": {
+    "eyebrow": "Get Involved",
+    "title": "Together, we can make hope visible.",
+    "text": "Be part of a community that listens, supports and takes action. Give your time, your skills, your partnership or your gift, and help someone take a step toward a brighter tomorrow.",
+    "image": "https://images.pexels.com/photos/7156167/pexels-photo-7156167.jpeg",
+    "imageAlt": "Smiling volunteers sorting donation boxes together"
+  },
+  "volunteer": {
+    "eyebrow": "Volunteer",
+    "heading": "Give your time, skills or energy.",
+    "text": "Volunteers are the heartbeat of SuperSoul Foundation. Whatever you bring, a few hours, a professional skill, a warm smile, there is a place for you.",
+    "roles": [
+      {
+        "t": "Community outreach",
+        "d": "Help prepare and share food and practical items with neighbours experiencing hardship.",
+        "icon": "ri-restaurant-2-line"
+      },
+      {
+        "t": "Awareness initiatives",
+        "d": "Support conversations and campaigns about women's safety and mental health.",
+        "icon": "ri-megaphone-line"
+      },
+      {
+        "t": "Events and campaigns",
+        "d": "Welcome walkers, set up gatherings and help our events run smoothly.",
+        "icon": "ri-calendar-event-line"
+      },
+      {
+        "t": "Skills and expertise",
+        "d": "Share professional skills: counselling, design, photography, writing, fundraising, administration.",
+        "icon": "ri-tools-line"
+      }
+    ],
+    "image": "https://images.pexels.com/photos/7475041/pexels-photo-7475041.jpeg",
+    "imageAlt": "A smiling young Black woman in a volunteer t-shirt"
+  },
+  "partner": {
+    "eyebrow": "Become a Partner",
+    "heading": "Collaborate to create meaningful impact.",
+    "text": "We partner with organizations, community groups and local businesses who want to stand with women and girls, support mental wellness and care for neighbours in need.",
+    "types": [
+      {
+        "t": "Community organizations",
+        "d": "Shelters, clinics, legal and social services, and community groups who can share referrals, expertise and resources."
+      },
+      {
+        "t": "Faith communities and schools",
+        "d": "Places where people gather, and where awareness, collection drives and volunteering can grow."
+      },
+      {
+        "t": "Local businesses",
+        "d": "Sponsor a program or event, donate goods or engage your team in a day of service."
+      }
+    ],
+    "image": "https://images.pexels.com/photos/8069816/pexels-photo-8069816.jpeg",
+    "imageAlt": "Two women shaking hands warmly"
+  },
+  "faq": [
+    {
+      "q": "Do I need experience to volunteer?",
+      "a": "No. Bring your heart and your willingness to learn. We will match you with something that fits your time and strengths."
+    },
+    {
+      "q": "Can I volunteer with friends, family or my team?",
+      "a": "Yes. Groups are welcome, and serving together is a wonderful way to connect. Tell us about your group in your message."
+    },
+    {
+      "q": "Can I support just one program?",
+      "a": "Absolutely. Let us know which program speaks to you, and we will connect your time, partnership or gift to that work."
+    },
+    {
+      "q": "How do I get started?",
+      "a": "Send us a message with the form below or email us. We will reply with the next steps."
+    }
+  ],
+  "form": {
+    "heading": "Start the conversation.",
+    "text": "Tell us a little about yourself and how you would like to help. We will get back to you.",
+    "choices": [
+      "Volunteering",
+      "Partnership",
+      "Donation",
+      "Walk It Off Sis!",
+      "SuperSoul Sisterhood",
+      "General enquiry"
+    ]
+  }
+}

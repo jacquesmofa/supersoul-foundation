@@ -1,0 +1,317 @@
+{
+  "programs": [
+    {
+      "slug": "women-and-girls-support",
+      "number": "01",
+      "tag": "Advocacy",
+      "name": "Women & Girls' Support",
+      "icon": "ri-shield-star-line",
+      "short": "Advocating for abused and vulnerable women and girls, helping amplify their voices and encouraging access to safe, supportive pathways.",
+      "lead": "Every woman and every girl deserves to feel safe, to be believed and to know where to turn. We stand beside those who have been hurt, and we speak up so their voices are not lost.",
+      "image": "https://images.pexels.com/photos/10123226/pexels-photo-10123226.jpeg",
+      "imageAlt": "A young Black woman speaking with passion into a microphone",
+      "story": [
+        "Abuse thrives in silence. Too many women and girls carry what happened to them alone, unsure who will listen, unsure whether help is real, and afraid of what speaking up might cost. SuperSoul Foundation exists, first of all, to break that silence with compassion.",
+        "Our advocacy work is about presence and voice. We create room for women and girls to be heard without judgement, we raise awareness of abuse and its warning signs in our community, and we encourage access to the safe, supportive pathways that already exist: crisis lines, shelters, counselling and legal information.",
+        "We do not replace emergency or professional services. We walk alongside them, helping people find the door, and making sure that no one has to knock on it alone."
+      ],
+      "points": [
+        {
+          "t": "Amplify voices",
+          "d": "Sharing stories, with consent and care, so that the experiences of women and girls shape how our community responds."
+        },
+        {
+          "t": "Raise awareness",
+          "d": "Talking openly about abuse, coercion and its warning signs, so families, friends and neighbours know how to respond."
+        },
+        {
+          "t": "Point to safe pathways",
+          "d": "Connecting women and girls with trusted crisis lines, shelters, counselling and legal information."
+        },
+        {
+          "t": "Stand alongside",
+          "d": "Offering encouragement and a steady presence, because healing is rarely a straight line."
+        }
+      ],
+      "help": [
+        "Share our awareness messages with the women and girls in your life",
+        "Volunteer at awareness events and community conversations",
+        "Partner with us as a shelter, clinic, legal or community service",
+        "Sponsor resources that help women and girls find support"
+      ],
+      "gallery": [
+        {
+          "src": "https://images.pexels.com/photos/3611417/pexels-photo-3611417.jpeg",
+          "alt": "Black women gathered at a community event, one speaking as others listen"
+        },
+        {
+          "src": "https://images.pexels.com/photos/8872472/pexels-photo-8872472.jpeg",
+          "alt": "A Black woman in a lilac suit speaking at a podium"
+        }
+      ],
+      "safety": true
+    },
+    {
+      "slug": "mental-health-awareness",
+      "number": "02",
+      "tag": "Wellness",
+      "name": "Mental Health Awareness",
+      "icon": "ri-heart-pulse-line",
+      "short": "Creating conversations that reduce stigma, encourage understanding and remind people that asking for support is a strength.",
+      "lead": "Asking for help is not weakness. It is courage. We open honest conversations about mental health so that more people feel free to reach out, and fewer people suffer in silence.",
+      "image": "https://images.pexels.com/photos/5234577/pexels-photo-5234577.jpeg",
+      "imageAlt": "Two Black women in a calm, caring conversation on a sofa",
+      "story": [
+        "Stigma is often the heaviest part of a mental health struggle. In many families and communities, sadness, anxiety and exhaustion are hidden behind a brave face, and people are told to stay strong when what they need is to be heard.",
+        "Through our wellness work, SuperSoul Foundation creates conversations that bring mental health into the open. We share plain-language information, encourage understanding between generations, and remind every person that their wellbeing matters.",
+        "Most of all, we want people to know that reaching out is a strength, and that support is there for them."
+      ],
+      "points": [
+        {
+          "t": "Start the conversation",
+          "d": "Community conversations and awareness moments that make it easier to talk about how we are really doing."
+        },
+        {
+          "t": "Reduce stigma",
+          "d": "Replacing shame and silence with understanding, kindness and accurate information."
+        },
+        {
+          "t": "Encourage support",
+          "d": "Reminding people that counselling, peer support and crisis lines exist, and that using them is a sign of strength."
+        },
+        {
+          "t": "Care for the carers",
+          "d": "Recognising the women who hold families and communities together, and encouraging them to care for themselves too."
+        }
+      ],
+      "help": [
+        "Join or host a conversation about mental wellness",
+        "Share our awareness messages online",
+        "Partner with us as a counsellor, clinic or wellness professional",
+        "Volunteer at wellness events"
+      ],
+      "gallery": [
+        {
+          "src": "https://images.pexels.com/photos/7295483/pexels-photo-7295483.jpeg",
+          "alt": "A Black woman sitting calmly in meditation"
+        },
+        {
+          "src": "https://images.pexels.com/photos/7078130/pexels-photo-7078130.jpeg",
+          "alt": "A Black woman taking a quiet, mindful moment outdoors"
+        }
+      ],
+      "safety": true
+    },
+    {
+      "slug": "feed-the-homeless",
+      "number": "03",
+      "tag": "Outreach",
+      "name": "Feed the Homeless",
+      "icon": "ri-restaurant-2-line",
+      "short": "Bringing care into the community through food outreach and practical acts of kindness for neighbours experiencing hardship.",
+      "lead": "A warm meal says: you are seen, you matter, you are not forgotten. We take care to the streets of our city, one plate and one conversation at a time.",
+      "image": "https://images.pexels.com/photos/9532273/pexels-photo-9532273.jpeg",
+      "imageAlt": "A hand offering a container of food to a person sitting on the sidewalk",
+      "imagePosition": "center 30%",
+      "story": [
+        "Hunger is never just about food. For a neighbour living on the street or struggling to make ends meet, a meal can also be a moment of warmth, of conversation and of dignity in a long and difficult day.",
+        "Our outreach brings that care directly into the community. Volunteers prepare and share food and practical items with neighbours experiencing hardship, and they do it the SuperSoul way: with respect, with eye contact and with time to listen.",
+        "Every shared meal is also a reminder for the rest of us. Homelessness and food insecurity are close to home, and each of us can do something about them."
+      ],
+      "points": [
+        {
+          "t": "Food outreach",
+          "d": "Preparing and sharing meals and food with neighbours who are going without."
+        },
+        {
+          "t": "Practical kindness",
+          "d": "Sharing practical items that make a hard day a little easier."
+        },
+        {
+          "t": "Dignity first",
+          "d": "Every person is greeted by name when we know it, with respect and without conditions."
+        },
+        {
+          "t": "Community-powered",
+          "d": "Every outreach is made possible by volunteers, donors and partners who give what they can."
+        }
+      ],
+      "help": [
+        "Volunteer to prepare or share food on outreach days",
+        "Donate food, supplies or funds for outreach",
+        "Partner with us as a restaurant, grocer or business",
+        "Organise a collection drive at work, school or your faith community"
+      ],
+      "gallery": [
+        {
+          "src": "https://images.pexels.com/photos/7156181/pexels-photo-7156181.jpeg",
+          "alt": "A smiling Black volunteer packing donation boxes"
+        },
+        {
+          "src": "https://images.pexels.com/photos/6591159/pexels-photo-6591159.jpeg",
+          "alt": "Hands passing a paper bag of groceries"
+        }
+      ]
+    },
+    {
+      "slug": "walk-it-off-sis",
+      "number": "04",
+      "tag": "Campaign",
+      "name": "Walk It Off Sis!",
+      "icon": "ri-walk-line",
+      "short": "A women-centred campaign encouraging connection, movement, positive wellbeing and the strength that comes from walking together.",
+      "lead": "Lace up, link arms and step out together. Walk It Off Sis! is our women-centred movement for wellbeing, connection and the strength we find when we walk side by side.",
+      "image": "https://images.pexels.com/photos/7625174/pexels-photo-7625174.jpeg",
+      "imageAlt": "Two Black women walking together on a forest trail, smiling",
+      "imagePosition": "center 35%",
+      "story": [
+        "Some days the weight is heavy. Walk It Off Sis! is an invitation to carry it together: to move our bodies, clear our minds and remind one another that no sister walks alone.",
+        "The campaign encourages women to make movement and connection part of their lives. A walk can be a conversation, a prayer, a celebration or a quiet moment of breathing. It can be a first step back to yourself after a hard season.",
+        "Whatever your pace, your size, your age or your story, there is room for you on the path. Come as you are. Leave a little lighter."
+      ],
+      "points": [
+        {
+          "t": "Connection",
+          "d": "Meeting other women, making friends and finding encouragement along the way."
+        },
+        {
+          "t": "Movement",
+          "d": "Gentle, joyful movement at every woman's own pace. No pressure, no competition."
+        },
+        {
+          "t": "Positive wellbeing",
+          "d": "Fresh air, laughter and conversation: simple things that lift the mind and the spirit."
+        },
+        {
+          "t": "Strength in numbers",
+          "d": "Walking together as a visible, joyful sisterhood in our community."
+        }
+      ],
+      "help": [
+        "Join the movement and invite a sister, a friend or your mother",
+        "Share the campaign on social media",
+        "Sponsor the campaign as a business or brand",
+        "Volunteer to help welcome walkers"
+      ],
+      "gallery": [
+        {
+          "src": "https://images.pexels.com/photos/8980987/pexels-photo-8980987.jpeg",
+          "alt": "A Black woman in pink activewear walking on a green forest trail"
+        },
+        {
+          "src": "https://images.pexels.com/photos/8692129/pexels-photo-8692129.jpeg",
+          "alt": "Women raising their arms in joy at sunset by the water"
+        },
+        {
+          "src": "https://images.pexels.com/photos/8769191/pexels-photo-8769191.jpeg",
+          "alt": "Two smiling women walking hand in hand along a park path"
+        }
+      ],
+      "campaign": true
+    },
+    {
+      "slug": "supersoul-sisterhood",
+      "number": "05",
+      "tag": "Sisterhood",
+      "name": "SuperSoul Sisterhood",
+      "icon": "ri-hearts-line",
+      "short": "A supportive space for women to connect, encourage one another and build a sense of belonging through shared experiences.",
+      "lead": "A circle of women who lift each other up. SuperSoul Sisterhood is a place to belong, to be encouraged and to grow, together.",
+      "image": "https://images.pexels.com/photos/27987135/pexels-photo-27987135.jpeg",
+      "imageAlt": "Six young Black women with braided hair standing close together, smiling",
+      "story": [
+        "Belonging changes everything. When a woman knows she has sisters in her corner, she is more likely to dream boldly, to heal fully and to reach out when life gets hard.",
+        "SuperSoul Sisterhood brings women together to share experiences, encourage one another and build friendships that last beyond a single event. It is a space for honest conversation, laughter and celebration, and for showing up for each other on the hard days too.",
+        "Here, every woman's story is honoured, every voice is welcome and no one has to pretend to have it all together."
+      ],
+      "points": [
+        {
+          "t": "Belonging",
+          "d": "A warm, welcoming circle where every woman is known and valued."
+        },
+        {
+          "t": "Encouragement",
+          "d": "Sisters who cheer each other on through new beginnings, setbacks and victories."
+        },
+        {
+          "t": "Shared experience",
+          "d": "Gatherings built around real conversation, shared stories and growth."
+        },
+        {
+          "t": "Confidence and growth",
+          "d": "Supporting women to step into their confidence, choices and purpose."
+        }
+      ],
+      "help": [
+        "Join the sisterhood and bring a friend",
+        "Volunteer to welcome and connect new members",
+        "Share your skills as a guest speaker or mentor",
+        "Sponsor a sisterhood gathering"
+      ],
+      "gallery": [
+        {
+          "src": "https://images.pexels.com/photos/33648284/pexels-photo-33648284.jpeg",
+          "alt": "A circle of smiling women with their heads close together"
+        },
+        {
+          "src": "https://images.pexels.com/photos/7951920/pexels-photo-7951920.jpeg",
+          "alt": "A group of Black women standing together, confident and smiling"
+        },
+        {
+          "src": "https://images.pexels.com/photos/5050135/pexels-photo-5050135.jpeg",
+          "alt": "Two smiling women embracing on a sunny street"
+        }
+      ]
+    },
+    {
+      "slug": "partnerships-and-volunteering",
+      "number": "06",
+      "tag": "Community",
+      "name": "Partnerships & Volunteering",
+      "icon": "ri-shake-hands-line",
+      "short": "Working alongside caring individuals, organizations and community partners to extend the reach of compassionate action.",
+      "lead": "No one changes a community alone. We work hand in hand with volunteers, organizations and businesses who share our heart, so that compassion can reach further.",
+      "image": "https://images.pexels.com/photos/8069816/pexels-photo-8069816.jpeg",
+      "imageAlt": "Two women shaking hands warmly in a bright office",
+      "story": [
+        "Compassion grows when it is shared. Every program at SuperSoul Foundation is carried by people who chose to give their time, skills and resources so that others could be supported.",
+        "We welcome volunteers from every walk of life, and we build partnerships with community groups, faith communities, schools, service providers and local businesses who want to make hope visible in Toronto.",
+        "Together we can reach more women and girls, start more conversations about mental health and share more meals with neighbours in need."
+      ],
+      "points": [
+        {
+          "t": "Volunteers",
+          "d": "Caring people who give time, energy and skills to outreach, awareness initiatives and events."
+        },
+        {
+          "t": "Community partners",
+          "d": "Organizations and groups who collaborate with us to extend support and share resources."
+        },
+        {
+          "t": "Business partners",
+          "d": "Local businesses who sponsor programs, donate goods or engage their teams in service."
+        },
+        {
+          "t": "Shared purpose",
+          "d": "Partnerships built on respect, clear goals and care for the people we serve."
+        }
+      ],
+      "help": [
+        "Volunteer your time, skills or energy",
+        "Introduce us to your organization, school or faith community",
+        "Sponsor a program or event",
+        "Engage your team in a day of service"
+      ],
+      "gallery": [
+        {
+          "src": "https://images.pexels.com/photos/7156167/pexels-photo-7156167.jpeg",
+          "alt": "Smiling volunteers sorting donation boxes together"
+        },
+        {
+          "src": "https://images.pexels.com/photos/7475041/pexels-photo-7475041.jpeg",
+          "alt": "A smiling young Black woman in a volunteer t-shirt"
+        }
+      ]
+    }
+  ]
+}

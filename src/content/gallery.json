@@ -1,0 +1,116 @@
+{
+  "albums": [
+    {
+      "slug": "sisterhood",
+      "title": "Sisterhood",
+      "description": "Women lifting women: belonging, laughter and encouragement.",
+      "photos": [
+        {
+          "src": "https://images.pexels.com/photos/27987135/pexels-photo-27987135.jpeg",
+          "alt": "Six young Black women with braided hair standing close together"
+        },
+        {
+          "src": "https://images.pexels.com/photos/33648284/pexels-photo-33648284.jpeg",
+          "alt": "A circle of smiling women with their heads close together"
+        },
+        {
+          "src": "https://images.pexels.com/photos/7951920/pexels-photo-7951920.jpeg",
+          "alt": "A group of Black women standing together, confident and smiling"
+        },
+        {
+          "src": "https://images.pexels.com/photos/5050135/pexels-photo-5050135.jpeg",
+          "alt": "Two smiling women embracing on a sunny street"
+        },
+        {
+          "src": "https://images.pexels.com/photos/12633625/pexels-photo-12633625.jpeg",
+          "alt": "Smiling women lying in a circle with their heads together"
+        },
+        {
+          "src": "https://images.pexels.com/photos/7358424/pexels-photo-7358424.jpeg",
+          "alt": "A Black mother and daughter hugging and laughing"
+        }
+      ]
+    },
+    {
+      "slug": "walk-it-off-sis",
+      "title": "Walk It Off Sis!",
+      "description": "Movement, fresh air and the strength of walking together.",
+      "photos": [
+        {
+          "src": "https://images.pexels.com/photos/7625174/pexels-photo-7625174.jpeg",
+          "alt": "Two Black women walking together on a forest trail"
+        },
+        {
+          "src": "https://images.pexels.com/photos/7625172/pexels-photo-7625172.jpeg",
+          "alt": "Two women walking arm in arm on a forest trail"
+        },
+        {
+          "src": "https://images.pexels.com/photos/8980987/pexels-photo-8980987.jpeg",
+          "alt": "A Black woman in pink activewear walking on a green trail"
+        },
+        {
+          "src": "https://images.pexels.com/photos/8769191/pexels-photo-8769191.jpeg",
+          "alt": "Two smiling women walking hand in hand along a park path"
+        },
+        {
+          "src": "https://images.pexels.com/photos/8692129/pexels-photo-8692129.jpeg",
+          "alt": "Women raising their arms in joy at sunset by the water"
+        }
+      ]
+    },
+    {
+      "slug": "outreach",
+      "title": "Outreach & Care",
+      "description": "Food, practical kindness and volunteers who show up.",
+      "photos": [
+        {
+          "src": "https://images.pexels.com/photos/9532273/pexels-photo-9532273.jpeg",
+          "alt": "A hand offering a meal to a person sitting on the sidewalk"
+        },
+        {
+          "src": "https://images.pexels.com/photos/7156181/pexels-photo-7156181.jpeg",
+          "alt": "A smiling Black volunteer packing donation boxes"
+        },
+        {
+          "src": "https://images.pexels.com/photos/7156167/pexels-photo-7156167.jpeg",
+          "alt": "Smiling volunteers sorting donation boxes together"
+        },
+        {
+          "src": "https://images.pexels.com/photos/6591159/pexels-photo-6591159.jpeg",
+          "alt": "Hands passing a paper bag of groceries"
+        },
+        {
+          "src": "https://images.pexels.com/photos/7475041/pexels-photo-7475041.jpeg",
+          "alt": "A smiling young Black woman in a volunteer t-shirt"
+        }
+      ]
+    },
+    {
+      "slug": "voices-and-wellness",
+      "title": "Voices & Wellness",
+      "description": "Speaking up, slowing down and caring for the mind.",
+      "photos": [
+        {
+          "src": "https://images.pexels.com/photos/10123226/pexels-photo-10123226.jpeg",
+          "alt": "A young Black woman speaking into a microphone"
+        },
+        {
+          "src": "https://images.pexels.com/photos/3611417/pexels-photo-3611417.jpeg",
+          "alt": "Black women gathered at a community event"
+        },
+        {
+          "src": "https://images.pexels.com/photos/5234577/pexels-photo-5234577.jpeg",
+          "alt": "Two Black women in a caring conversation"
+        },
+        {
+          "src": "https://images.pexels.com/photos/7295483/pexels-photo-7295483.jpeg",
+          "alt": "A Black woman sitting calmly in meditation"
+        },
+        {
+          "src": "https://images.pexels.com/photos/18683915/pexels-photo-18683915.jpeg",
+          "alt": "A Black woman smiling up into golden sunlight"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "blurb": "A Toronto community nonprofit standing with women and girls, raising awareness of mental health and showing up with practical care for neighbours facing hardship.",
+  "promise": "Restoring Hope, Rebuilding Lives.",
+  "columns": [
+    {
+      "title": "Explore",
+      "links": [
+        { "label": "About us", "to": "/about" },
+        { "label": "Our programs", "to": "/programs" },
+        { "label": "Gallery", "to": "/gallery" },
+        { "label": "Contact", "to": "/contact" }
+      ]
+    },
+    {
+      "title": "Stand with us",
+      "links": [
+        { "label": "Volunteer", "to": "/get-involved#volunteer" },
+        { "label": "Become a partner", "to": "/get-involved#partner" },
+        { "label": "Make a donation", "to": "/donate" },
+        { "label": "Walk It Off Sis!", "to": "/programs/walk-it-off-sis" }
+      ]
+    }
+  ],
+  "legal": [
+    { "label": "Privacy", "to": "/privacy" },
+    { "label": "Accessibility", "to": "/accessibility" }
+  ]
+}

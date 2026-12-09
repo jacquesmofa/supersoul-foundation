@@ -1,0 +1,36 @@
+{
+  "heading": "If you need help right now",
+  "text": "SuperSoul Foundation is not a crisis service. If you or someone you know is in danger or in crisis, please reach out to these free services. They are available 24 hours a day.",
+  "lines": [
+    {
+      "name": "Emergency",
+      "detail": "Immediate danger to you or someone else",
+      "number": "911",
+      "tel": "911"
+    },
+    {
+      "name": "Assaulted Women's Helpline",
+      "detail": "Ontario, 24/7 crisis counselling, safety planning and shelter referrals. Mobile: #SAFE (#7233)",
+      "number": "1-866-863-0511",
+      "tel": "+18668630511"
+    },
+    {
+      "name": "9-8-8 Suicide Crisis Helpline",
+      "detail": "Canada, call or text, 24/7",
+      "number": "9-8-8",
+      "tel": "988"
+    },
+    {
+      "name": "Kids Help Phone",
+      "detail": "Young people, 24/7. Text CONNECT to 686868",
+      "number": "1-800-668-6868",
+      "tel": "+18006686868"
+    },
+    {
+      "name": "211 Ontario",
+      "detail": "Find community, social and health services near you",
+      "number": "2-1-1",
+      "tel": "211"
+    }
+  ]
+}

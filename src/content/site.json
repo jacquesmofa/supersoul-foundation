@@ -1,0 +1,30 @@
+{
+  "name": "SuperSoul Foundation Inc.",
+  "short": "SuperSoul",
+  "subline": "Foundation",
+  "tagline": "Restoring Hope, Rebuilding Lives.",
+  "eyebrow": "Hope • Dignity • Empowerment",
+  "founded": "2023",
+  "city": "Toronto, Ontario, Canada",
+  "contact": {
+    "email": "Supersoulfoundation1@gmail.com",
+    "phone": "",
+    "address": "",
+    "mapUrl": "",
+    "hours": ""
+  },
+  "socials": [
+    { "label": "Instagram", "url": "", "icon": "ri-instagram-line" },
+    { "label": "Facebook", "url": "", "icon": "ri-facebook-circle-fill" },
+    { "label": "TikTok", "url": "", "icon": "ri-tiktok-fill" },
+    { "label": "LinkedIn", "url": "", "icon": "ri-linkedin-box-fill" },
+    { "label": "YouTube", "url": "", "icon": "ri-youtube-fill" }
+  ],
+  "forms": {
+    "web3formsKey": ""
+  },
+  "donate": {
+    "link": "",
+    "charityNumber": ""
+  }
+}

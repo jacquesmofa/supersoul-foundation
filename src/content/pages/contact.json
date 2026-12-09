@@ -1,0 +1,18 @@
+{
+  "hero": {
+    "eyebrow": "Let's Connect",
+    "title": "We would love to hear from you.",
+    "text": "Have a question, want to volunteer, or interested in partnering with us? Send us a message and let's start a conversation."
+  },
+  "form": {
+    "choices": [
+      "General enquiry",
+      "Volunteering",
+      "Donation",
+      "Partnership",
+      "Programs and support",
+      "Media enquiry"
+    ],
+    "note": "Until our online form is switched on, sending opens your email app with your message addressed to SuperSoul Foundation. No information is stored on this website."
+  }
+}

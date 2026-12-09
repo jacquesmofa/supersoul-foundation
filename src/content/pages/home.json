@@ -1,0 +1,139 @@
+{
+  "hero": {
+    "eyebrow": "Hope • Dignity • Empowerment",
+    "line1": "Restoring hope.",
+    "line2": "Rebuilding lives.",
+    "text": "We believe every woman, every girl and every person facing hardship deserves to be seen, supported and given room to thrive. Together, we can build a kinder, safer and stronger community.",
+    "primary": {
+      "label": "Make a Difference",
+      "to": "/get-involved"
+    },
+    "secondary": {
+      "label": "Discover Our Mission",
+      "to": "/about"
+    },
+    "photos": [
+      {
+        "src": "https://images.pexels.com/photos/18683915/pexels-photo-18683915.jpeg",
+        "alt": "A Black woman smiling up into warm golden sunlight"
+      },
+      {
+        "src": "https://images.pexels.com/photos/33648284/pexels-photo-33648284.jpeg",
+        "alt": "A circle of smiling women with their heads close together"
+      },
+      {
+        "src": "https://images.pexels.com/photos/7625174/pexels-photo-7625174.jpeg",
+        "alt": "Two Black women walking together on a forest trail"
+      },
+      {
+        "src": "https://images.pexels.com/photos/10123226/pexels-photo-10123226.jpeg",
+        "alt": "A young Black woman speaking into a microphone"
+      },
+      {
+        "src": "https://images.pexels.com/photos/9532273/pexels-photo-9532273.jpeg",
+        "alt": "A hand offering a meal to a person sitting on the sidewalk"
+      },
+      {
+        "src": "https://images.pexels.com/photos/7358424/pexels-photo-7358424.jpeg",
+        "alt": "A Black mother and daughter hugging and laughing"
+      }
+    ]
+  },
+  "ribbon": [
+    "Support",
+    "Empower",
+    "Restore",
+    "Rebuild",
+    "Hope",
+    "Dignity",
+    "Compassion",
+    "Community"
+  ],
+  "who": {
+    "eyebrow": "Who We Are",
+    "heading": "A community where hope can grow.",
+    "text": [
+      "SuperSoul Foundation Inc. is a community-focused nonprofit dedicated to supporting women and girls, promoting mental wellness and extending practical care to people experiencing hardship.",
+      "Our work is rooted in compassion, respect and the belief that positive change begins when we stand together. Founded in 2023, we bring people together through advocacy, awareness initiatives and community outreach."
+    ],
+    "imageA": "https://images.pexels.com/photos/7951920/pexels-photo-7951920.jpeg",
+    "imageAltA": "A group of Black women standing together, confident and smiling",
+    "imageB": "https://images.pexels.com/photos/5050135/pexels-photo-5050135.jpeg",
+    "imageAltB": "Two women embracing and smiling on a sunny street",
+    "link": {
+      "label": "Read our story",
+      "to": "/about"
+    }
+  },
+  "mission": {
+    "eyebrow": "Our Mission",
+    "text": "To restore hope and rebuild lives by creating supportive spaces, raising awareness, advocating for vulnerable women and girls, and responding to community needs with compassion and action."
+  },
+  "programs": {
+    "eyebrow": "What We Do",
+    "heading": "Care that creates possibility.",
+    "text": "Our initiatives are designed to raise awareness, offer encouragement and connect people with meaningful community support. Choose a program to explore it."
+  },
+  "walk": {
+    "eyebrow": "Our Campaign",
+    "heading": "Walk It Off",
+    "script": "Sis!",
+    "text": "A women-centred campaign encouraging connection, movement, positive wellbeing and the strength that comes from walking together. Whatever your pace, there is a place for you on the path.",
+    "cta": {
+      "label": "Join the movement",
+      "to": "/programs/walk-it-off-sis"
+    }
+  },
+  "commitment": {
+    "eyebrow": "Our Commitment",
+    "heading": "Small acts. Lasting impact.",
+    "text": "Every conversation, every shared meal, every act of advocacy and every connection can help someone take a step toward a brighter tomorrow. We are committed to showing up with care and building a community where no one feels invisible.",
+    "items": [
+      "Stand up for women and girls",
+      "Promote mental health awareness",
+      "Support neighbours facing food insecurity",
+      "Create connection through sisterhood",
+      "Build stronger community partnerships"
+    ]
+  },
+  "ways": {
+    "eyebrow": "Be Part of the Change",
+    "heading": "Your support can change a story.",
+    "text": "There are many ways to stand with SuperSoul Foundation and help extend care throughout our community.",
+    "items": [
+      {
+        "title": "Volunteer",
+        "text": "Give your time, skills or energy to community outreach, awareness initiatives and events.",
+        "to": "/get-involved#volunteer",
+        "cta": "Volunteer with us",
+        "image": "https://images.pexels.com/photos/7475041/pexels-photo-7475041.jpeg",
+        "imageAlt": "A smiling young Black woman in a volunteer t-shirt"
+      },
+      {
+        "title": "Become a Partner",
+        "text": "Collaborate with us as an organization, community group or local business to create meaningful impact.",
+        "to": "/get-involved#partner",
+        "cta": "Explore partnership",
+        "image": "https://images.pexels.com/photos/8069816/pexels-photo-8069816.jpeg",
+        "imageAlt": "Two women shaking hands warmly"
+      },
+      {
+        "title": "Make a Donation",
+        "text": "Help sustain outreach and community initiatives, or sponsor a program that is close to your heart.",
+        "to": "/donate",
+        "cta": "Support our mission",
+        "image": "https://images.pexels.com/photos/7358424/pexels-photo-7358424.jpeg",
+        "imageAlt": "A Black mother and daughter hugging and laughing"
+      }
+    ]
+  },
+  "connect": {
+    "eyebrow": "Let's Connect",
+    "heading": "We would love to hear from you.",
+    "text": "Have a question, want to volunteer, or interested in partnering with us? Send us a message and let's start a conversation.",
+    "cta": {
+      "label": "Send a message",
+      "to": "/contact"
+    }
+  }
+}
