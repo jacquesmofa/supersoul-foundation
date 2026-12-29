@@ -3,7 +3,7 @@
     "eyebrow": "Get Involved",
     "title": "Together, we can make hope visible.",
     "text": "Be part of a community that listens, supports and takes action. Give your time, your skills, your partnership or your gift, and help someone take a step toward a brighter tomorrow.",
-    "image": "https://images.pexels.com/photos/7156167/pexels-photo-7156167.jpeg",
+    "image": "/media/photos/stock-7156167.webp",
     "imageAlt": "Smiling volunteers sorting donation boxes together"
   },
   "volunteer": {
@@ -32,7 +32,7 @@
         "icon": "ri-tools-line"
       }
     ],
-    "image": "https://images.pexels.com/photos/7475041/pexels-photo-7475041.jpeg",
+    "image": "/media/photos/stock-7475041.webp",
     "imageAlt": "A smiling young Black woman in a volunteer t-shirt"
   },
   "partner": {
@@ -53,7 +53,7 @@
         "d": "Sponsor a program or event, donate goods or engage your team in a day of service."
       }
     ],
-    "image": "https://images.pexels.com/photos/8069816/pexels-photo-8069816.jpeg",
+    "image": "/media/photos/stock-8069816.webp",
     "imageAlt": "Two women shaking hands warmly"
   },
   "faq": [

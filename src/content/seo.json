@@ -18,77 +18,77 @@
       "path": "/about",
       "title": "About Us | SuperSoul Foundation, Toronto",
       "description": "Founded in Toronto in 2023, SuperSoul Foundation restores hope through supportive spaces, awareness, advocacy for women and girls, and compassionate outreach.",
-      "image": "https://images.pexels.com/photos/7951920/pexels-photo-7951920.jpeg",
+      "image": "/media/photos/stock-7951920.webp",
       "imageAlt": "A group of Black women standing together, smiling"
     },
     {
       "path": "/programs",
       "title": "Our Programs | SuperSoul Foundation",
       "description": "Women & Girls' Support, Mental Health Awareness, Feed the Homeless, Walk It Off Sis!, SuperSoul Sisterhood, and Partnerships & Volunteering.",
-      "image": "https://images.pexels.com/photos/33648284/pexels-photo-33648284.jpeg",
+      "image": "/media/photos/stock-33648284.webp",
       "imageAlt": "A circle of smiling women with their heads close together"
     },
     {
       "path": "/programs/women-and-girls-support",
       "title": "Women & Girls' Support | SuperSoul Foundation",
       "description": "Advocating for abused and vulnerable women and girls, amplifying their voices and encouraging access to safe, supportive pathways in Toronto.",
-      "image": "https://images.pexels.com/photos/10123226/pexels-photo-10123226.jpeg",
+      "image": "/media/photos/stock-10123226.webp",
       "imageAlt": "A young Black woman speaking with passion into a microphone"
     },
     {
       "path": "/programs/mental-health-awareness",
       "title": "Mental Health Awareness | SuperSoul Foundation",
       "description": "Conversations that reduce stigma, encourage understanding and remind people that asking for mental health support is a strength.",
-      "image": "https://images.pexels.com/photos/5234577/pexels-photo-5234577.jpeg",
+      "image": "/media/photos/stock-5234577.webp",
       "imageAlt": "Two Black women in a calm, caring conversation on a sofa"
     },
     {
       "path": "/programs/feed-the-homeless",
       "title": "Feed the Homeless | SuperSoul Foundation",
       "description": "Food outreach and practical acts of kindness for Toronto neighbours experiencing homelessness and hardship, shared with dignity.",
-      "image": "https://images.pexels.com/photos/9532273/pexels-photo-9532273.jpeg",
+      "image": "/media/photos/stock-9532273.webp",
       "imageAlt": "A hand offering a container of food to a person sitting on the sidewalk"
     },
     {
       "path": "/programs/walk-it-off-sis",
       "title": "Walk It Off Sis! | SuperSoul Foundation",
       "description": "A women-centred campaign for connection, movement and positive wellbeing: the strength that comes from walking together. Join the movement.",
-      "image": "https://images.pexels.com/photos/7625174/pexels-photo-7625174.jpeg",
+      "image": "/media/photos/stock-7625174.webp",
       "imageAlt": "Two Black women walking together on a forest trail, smiling"
     },
     {
       "path": "/programs/supersoul-sisterhood",
       "title": "SuperSoul Sisterhood | SuperSoul Foundation",
       "description": "A supportive space for women to connect, encourage one another and build belonging through shared experiences. Find your community.",
-      "image": "https://images.pexels.com/photos/27987135/pexels-photo-27987135.jpeg",
+      "image": "/media/photos/stock-27987135.webp",
       "imageAlt": "Six young Black women with braided hair standing close together, smiling"
     },
     {
       "path": "/programs/partnerships-and-volunteering",
       "title": "Partnerships & Volunteering | SuperSoul Foundation",
       "description": "Volunteer or partner with SuperSoul Foundation: work alongside caring people and organizations to extend the reach of compassionate action.",
-      "image": "https://images.pexels.com/photos/8069816/pexels-photo-8069816.jpeg",
+      "image": "/media/photos/stock-8069816.webp",
       "imageAlt": "Two women shaking hands warmly in a bright office"
     },
     {
       "path": "/get-involved",
       "title": "Get Involved: Volunteer & Partner | SuperSoul Foundation",
       "description": "Volunteer your time and skills, partner as an organization or business, or give a gift. Together we can make hope visible in Toronto.",
-      "image": "https://images.pexels.com/photos/7156167/pexels-photo-7156167.jpeg",
+      "image": "/media/photos/stock-7156167.webp",
       "imageAlt": "Smiling volunteers sorting donation boxes"
     },
     {
       "path": "/donate",
       "title": "Support Our Work | SuperSoul Foundation",
       "description": "Your gift sustains food outreach, awareness for women's safety and mental health, and spaces where women and girls belong. Give or sponsor a program.",
-      "image": "https://images.pexels.com/photos/7358424/pexels-photo-7358424.jpeg",
+      "image": "/media/photos/stock-7358424.webp",
       "imageAlt": "A Black mother and daughter hugging and laughing"
     },
     {
       "path": "/gallery",
       "title": "Gallery | SuperSoul Foundation",
       "description": "Moments of hope: sisterhood, care, movement and joy. Photos that capture the spirit of SuperSoul Foundation and its community in Toronto.",
-      "image": "https://images.pexels.com/photos/27987135/pexels-photo-27987135.jpeg",
+      "image": "/media/photos/stock-27987135.webp",
       "imageAlt": "Six young Black women standing close together, smiling"
     },
     {
